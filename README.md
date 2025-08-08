@@ -1,4 +1,4 @@
-# pybind11-torch-embed
+# pybind11-torch-embed (PyTorch + conda)
 
 使用 pybind11 在 C++ 中嵌入 Python，并在已激活的 conda 环境中调用基于 PyTorch/CUDA 的推理函数的最小示例。
 
@@ -24,7 +24,7 @@
 ### 克隆与子模块
 ```bash
 # 克隆仓库
-git clone <your-repo-url> pybind11-torch-embed
+git clone https://github.com/GavinSun0921/pybind11-torch-embed.git
 cd pybind11-torch-embed
 
 # 初始化/更新子模块
